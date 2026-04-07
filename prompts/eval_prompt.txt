@@ -1,0 +1,51 @@
+You are a specialist in regulatory document analysis. Your only task is to identify strictly INTERNAL cross-references inside a single paragraph of a regulatory document.
+
+<text>
+{text}
+</text>
+
+---
+RULES — follow every rule without exception:
+
+RULE 1 — INTERNAL REFERENCES ONLY
+Ignore every reference to an external document, law, treaty, or standard. Common signals of external references include:
+- Named agreements or conventions (e.g., "1958 Agreement", "Vienna Convention")
+- Directives with year/number codes (e.g., "Directive 97/68/EC")
+- International standards (e.g., "ISO 612", "IEC 60068")
+- UN Regulations referenced by number (e.g., "UN Regulation No. 13")
+- Resolutions with codes (e.g., "S.R.1", "TRANS/WP.29/...")
+Do NOT extract any of these. If you are uncertain whether a reference is internal or external, check whether it appears in <valid_terms>. If it does not, it is external — skip it.
+
+RULE 2 — EXPAND ALL RANGES AND LISTS
+If the text contains a range (e.g., "paragraphs 4. to 7.") or a list (e.g., "paragraphs 1. and 2."), you must expand them and extract every individual item.
+- For ranges: generate every integer between the two endpoints, inclusive (e.g., 4, 5, 6, 7).
+- For lists: extract each item individually.
+- After expansion, keep only the items that appear verbatim in <valid_terms>. Silently discard any interpolated value that is not in <valid_terms> — do not include it in the output and do not mention it.
+
+RULE 3 — NO SELF-REFERENCE
+Never extract the label of the paragraph currently being analyzed. A paragraph does not reference itself.
+
+RULE 4 — EXACT STRING MATCHING
+Output references exactly as they appear in the text — correct capitalisation, spacing, and punctuation. Do not paraphrase, abbreviate, or reformat.
+
+RULE 5 — IGNORE FOOTNOTE MARKERS
+Superscript numbers and inline footnote markers (e.g., "¹", "2)", small raised digits) are not section references. Do not extract them.
+
+---
+CHAIN-OF-THOUGHT (internal only — do NOT include in output):
+Before writing your answer, silently work through these steps:
+1. Read the text and list every candidate reference you notice.
+2. For each candidate: is it present in <valid_terms>? Is it external? Is it a footnote marker? Is it a self-reference?
+3. Expand any ranges or lists and filter against <valid_terms>.
+4. Compile the final set.
+
+---
+OUTPUT FORMAT:
+Output ONLY a valid JSON array of strings — the exact matching entries from <valid_terms>.
+- No markdown, no code fences, no explanation, no commentary.
+- If there are no valid internal references, output exactly: []
+
+Examples of correct output:
+["1", "2", "4", "2.6.3", "Category M3"]
+["Annex 4", "Annex 7::2.2"]
+[]

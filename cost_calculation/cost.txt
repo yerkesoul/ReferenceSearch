@@ -1,0 +1,63 @@
+============================================================================
+  HYBRID ROUTER — AWS BEDROCK COST ESTIMATE
+============================================================================
+  Documents in run        : 941
+  Total LLM calls         : 723  (RED 328 + UNCLASSIFIED 395)
+  Regex-only paragraphs   : 218  (GREEN — $0 LLM cost)
+  Avg input tokens / call : 400  (+ 180 template overhead)
+  Avg output tokens / call: 80
+
+  ────────────────────────────────────────────────────────────────────────
+  PRICING MODE: On-Demand
+  ────────────────────────────────────────────────────────────────────────
+  Model                        Input $/1K   Out $/1K    Input $   Output $     TOTAL $  Gen
+  ---------------------------- ---------- ---------- ---------- ---------- -----------  ---
+  Claude Haiku 4.5             $ 0.00100  $ 0.00500  $  0.4193  $  0.2892  $   0.7085  current
+  Claude Sonnet 4.6            $ 0.00300  $ 0.01500  $  1.2580  $  0.8676  $   2.1256  current
+  Claude Opus 4.6              $ 0.00500  $ 0.02500  $  2.0967  $  1.4460  $   3.5427  current
+  Claude 3.7 Sonnet            $ 0.00300  $ 0.01500  $  1.2580  $  0.8676  $   2.1256  legacy
+  Claude 3.5 Haiku             $ 0.00080  $ 0.00400  $  0.3355  $  0.2314  $   0.5668  legacy
+  Claude 3.5 Sonnet v2         $ 0.00300  $ 0.01500  $  1.2580  $  0.8676  $   2.1256  legacy
+  Claude 3.5 Sonnet (orig)     $ 0.00600  $ 0.03000  $  2.5160  $  1.7352  $   4.2512  legacy
+  Claude 3 Opus                $ 0.01500  $ 0.07500  $  6.2901  $  4.3380  $  10.6281  legacy
+  Claude 3 Sonnet              $ 0.00300  $ 0.01500  $  1.2580  $  0.8676  $   2.1256  legacy
+  Claude 3 Haiku               $ 0.00025  $ 0.00125  $  0.1048  $  0.0723  $   0.1771  legacy ◀ you
+
+  ────────────────────────────────────────────────────────────────────────
+  PRICING MODE: Batch (50% off)
+  ────────────────────────────────────────────────────────────────────────
+  Model                        Input $/1K   Out $/1K    Input $   Output $     TOTAL $  Gen
+  ---------------------------- ---------- ---------- ---------- ---------- -----------  ---
+  Claude Haiku 4.5             $ 0.00050  $ 0.00250  $  0.2097  $  0.1446  $   0.3543  current
+  Claude Sonnet 4.6            $ 0.00150  $ 0.00750  $  0.6290  $  0.4338  $   1.0628  current
+  Claude Opus 4.6              $ 0.00250  $ 0.01250  $  1.0483  $  0.7230  $   1.7713  current
+  Claude 3.7 Sonnet            $ 0.00150  $ 0.00750  $  0.6290  $  0.4338  $   1.0628  legacy
+  Claude 3.5 Haiku             $ 0.00040  $ 0.00200  $  0.1677  $  0.1157  $   0.2834  legacy
+  Claude 3.5 Sonnet v2         $ 0.00150  $ 0.00750  $  0.6290  $  0.4338  $   1.0628  legacy
+  Claude 3.5 Sonnet (orig)     $ 0.00300  $ 0.01500  $  1.2580  $  0.8676  $   2.1256  legacy
+  Claude 3 Opus                $ 0.00750  $ 0.03750  $  3.1450  $  2.1690  $   5.3140  legacy
+  Claude 3 Sonnet              $ 0.00150  $ 0.00750  $  0.6290  $  0.4338  $   1.0628  legacy
+  Claude 3 Haiku               $ 0.00013  $ 0.00063  $  0.0524  $  0.0362  $   0.0886  legacy ◀ you
+
+  ────────────────────────────────────────────────────────────────────────
+  SCALE PROJECTIONS (on-demand, current run as one batch)
+  ────────────────────────────────────────────────────────────────────────
+  Model                             x1 run    x30 (mo)     x365 (yr)
+  ----------------------------  ----------  ----------  ------------
+  Claude Haiku 4.5              $   0.7085  $    21.26  $     258.62
+  Claude Sonnet 4.6             $   2.1256  $    63.77  $     775.85
+  Claude Opus 4.6               $   3.5427  $   106.28  $    1293.09
+  Claude 3.7 Sonnet             $   2.1256  $    63.77  $     775.85
+  Claude 3.5 Haiku              $   0.5668  $    17.00  $     206.89
+  Claude 3.5 Sonnet v2          $   2.1256  $    63.77  $     775.85
+  Claude 3.5 Sonnet (orig)      $   4.2512  $   127.54  $    1551.70
+  Claude 3 Opus                 $  10.6281  $   318.84  $    3879.26
+  Claude 3 Sonnet               $   2.1256  $    63.77  $     775.85
+  Claude 3 Haiku                $   0.1771  $     5.31  $      64.65 ◀ you
+
+  ────────────────────────────────────────────────────────────────────────
+  NOTE: Regex (GREEN) path has zero token cost.
+  Batch inference saves 50% but results arrive within 24 hours.
+  Prices sourced from aws.amazon.com/bedrock/pricing — March 2026.
+  Always verify current rates before budgeting.
+============================================================================

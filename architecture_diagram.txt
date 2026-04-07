@@ -1,0 +1,128 @@
+=======================================================================
+  SYSTEM ARCHITECTURE
+=======================================================================
+
+  INPUT
+  -----
+  evaluation_data.json / test_data.json
+  (paragraphLinks: id, text, targetIds)
+         |
+         v
+  +--------------+
+  |  indexer.py  |  Builds label -> UUID dictionary
+  |              |  e.g. "5.2.1" -> "659d4ec2..."
+  |              |       "Annex 3" -> "65a4fde3..."
+  +--------------+
+         |
+         | paragraph_index.json
+         |
+         v
+  =======================================================================
+  PATH A: NLP BASELINE  (baseline_nlp.py / baseline_nlp_prediction.py)
+  =======================================================================
+
+  paragraph text
+         |
+         v
+  +--------------------+
+  | Regex Extractor    |  Matches section/annex/table/figure labels
+  |                    |  e.g. "paragraph 5.2.1", "Annex 3", "Table 1"
+  +--------------------+
+         |
+         | extracted labels
+         v
+  +--------------------+
+  | Label Resolver     |  Looks up each label in paragraph_index.json
+  |                    |  Discards self-references
+  +--------------------+
+         |
+         | predicted UUIDs
+         v
+  output/test_predictions.json          (FINAL SUBMISSION)
+  output/failed_cases.json + success_cases.json   (evaluation only)
+
+
+  =======================================================================
+  PATH B: HYBRID ROUTER  (hybrid_router.py)
+  =======================================================================
+
+  paragraph text
+         |
+         v
+  +-------------------------+
+  | Traffic-Cop Classifier  |
+  |                         |
+  |  RED flag patterns? --> RED
+  |  GREEN pattern only? --> GREEN
+  |  Neither?            --> UNCLASSIFIED
+  +-------------------------+
+         |
+         +---------------------+---------------------+
+         |                     |                     |
+      GREEN (88%)           RED (12%)        UNCLASSIFIED (0%)
+         |                     |                     |
+         v                     +----------+----------+
+  +-------------+                         |
+  | Regex path  |                         v
+  | (mirrors    |              +---------------------+
+  |  baseline)  |              |  Claude Haiku 3     |
+  +-------------+              |  via AWS Bedrock     |
+         |                     |                      |
+         | predicted UUIDs     |  Returns JSON array  |
+         |                     |  of matched labels   |
+         |                     +---------------------+
+         |                              |
+         |                    +--------------------+
+         |                    |  Label Resolver    |
+         |                    |  (same index)      |
+         |                    +--------------------+
+         |                              |
+         +------------------------------+
+                       |
+                       v
+         output/hybrid_predictions.json
+
+
+  =======================================================================
+  EVALUATION & ANALYSIS LAYER
+  =======================================================================
+
+  output/failed_cases.json
+  output/success_cases.json
+         |
+         v
+  +----------------------+        +----------------------+
+  | pattern_analysis.py  | -----> | output/              |
+  |                      |        | pattern_report.json  |
+  | Classifies each      |        +----------------------+
+  | paragraph as GREEN,  |                 |
+  | RED, UNCLASSIFIED    |                 v
+  | based on text flags  |        +----------------------+
+  +----------------------+        | visualize_results.py |
+                                  | -> graphs_nlp/       |
+                                  +----------------------+
+
+  output/hybrid_predictions.json
+         |
+         v
+  +----------------------+        +----------------------+
+  | analyze_hybrid_py.py | -----> | hybrid_report/       |
+  |                      |        | report.txt           |
+  | Computes accuracy,   |        | -> graphs_hybrid/    |
+  | error breakdown,     |        +----------------------+
+  | method comparison    |
+  +----------------------+
+
+
+  =======================================================================
+  ACCURACY SUMMARY
+  =======================================================================
+
+  Stage                                  Accuracy
+  ---------------------------------------+--------
+  Baseline (with self-reference bug)     ~40%
+  Baseline (bug fixed)                   86.93%
+  Hybrid router (evaluation set)         63.34%
+  Final submission (NLP baseline)        ~86-88% expected on test set
+
+=======================================================================

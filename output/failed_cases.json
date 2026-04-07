@@ -1,0 +1,2199 @@
+{
+  "summary": {
+    "total_paragraphs": 941,
+    "perfect_matches": 834,
+    "failed_paragraphs": 107,
+    "accuracy_pct": 88.63,
+    "error_type_counts": {
+      "mixed": 13,
+      "spurious_extraction": 68,
+      "under_extraction": 5,
+      "complete_miss": 18,
+      "over_extraction": 3
+    }
+  },
+  "failed_cases": [
+    {
+      "paragraph_id": "659d50872e63b7837a047ba6",
+      "text_snippet": "The text hereafter updates the recommendations of the Consolidated Resolution on the Construction of Vehicles and provides information on the legal texts under the framework of the 1958 Agreement (UN...",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "1",
+        "3",
+        "4",
+        "8",
+        "Annex 3",
+        "Annex 4",
+        "Annex 5",
+        "Annex 6",
+        "Annex 7"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357384f",
+        "659d4ec2cbbf0962d35738b0",
+        "659d4ec2cbbf0962d357393b",
+        "659d4ec2cbbf0962d3573947",
+        "659d4ec2cbbf0962d3573b65",
+        "659d4ec2cbbf0962d3573b67",
+        "659d4ec2cbbf0962d3573b8b",
+        "65a78d1751cc3e398aba21b0",
+        "65c49d2396f2e45668ab1129"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d357384f",
+        "659d4ec2cbbf0962d357385b",
+        "659d4ec2cbbf0962d35738b0",
+        "659d4ec2cbbf0962d357393b",
+        "659d4ec2cbbf0962d357393e",
+        "659d4ec2cbbf0962d3573941",
+        "659d4ec2cbbf0962d3573944",
+        "659d4ec2cbbf0962d3573947",
+        "659d4ec2cbbf0962d3573b67",
+        "659d4ec2cbbf0962d3573b8b",
+        "65a78d1751cc3e398aba21b0",
+        "65c49d2396f2e45668ab1129"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d357385b",
+        "659d4ec2cbbf0962d357393e",
+        "659d4ec2cbbf0962d3573941",
+        "659d4ec2cbbf0962d3573944"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573899",
+      "text_snippet": "2.8.2.2. Power-driven vehicles other than those referred to in paragraph 2.8.2.1. shall be loaded to the technically permissible maximum mass stated by the manufacturer.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "2.8.2.1",
+        "2.8.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573898"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573898"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d357393c",
+      "text_snippet": "The table below contains the requirements or a group of requirements in the field of active safety, already adopted by the World Forum and included into UN Regulations. For any requirement or group of...",
+      "error_type": "under_extraction",
+      "extracted_labels": [
+        "8.1",
+        "8.4",
+        "8.3.2",
+        "Annex 2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573949",
+        "659d4ec2cbbf0962d3573967",
+        "659d4ec2cbbf0962d3573968",
+        "659d4ec2cbbf0962d3573b5b"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573949",
+        "659d4ec2cbbf0962d357394a",
+        "659d4ec2cbbf0962d357394b",
+        "659d4ec2cbbf0962d357394c",
+        "659d4ec2cbbf0962d357394d",
+        "659d4ec2cbbf0962d357394e",
+        "659d4ec2cbbf0962d357394f",
+        "659d4ec2cbbf0962d3573950",
+        "659d4ec2cbbf0962d3573951",
+        "659d4ec2cbbf0962d3573952",
+        "659d4ec2cbbf0962d3573953",
+        "659d4ec2cbbf0962d3573954",
+        "659d4ec2cbbf0962d3573955",
+        "659d4ec2cbbf0962d3573956",
+        "659d4ec2cbbf0962d3573957",
+        "659d4ec2cbbf0962d3573958",
+        "659d4ec2cbbf0962d3573959",
+        "659d4ec2cbbf0962d357395a",
+        "659d4ec2cbbf0962d357395b",
+        "659d4ec2cbbf0962d357395c",
+        "659d4ec2cbbf0962d357395d",
+        "659d4ec2cbbf0962d357395e",
+        "659d4ec2cbbf0962d357395f",
+        "659d4ec2cbbf0962d3573960",
+        "659d4ec2cbbf0962d3573961",
+        "659d4ec2cbbf0962d3573962",
+        "659d4ec2cbbf0962d3573963",
+        "659d4ec2cbbf0962d3573964",
+        "659d4ec2cbbf0962d3573965",
+        "659d4ec2cbbf0962d3573966",
+        "659d4ec2cbbf0962d3573967",
+        "659d4ec2cbbf0962d3573968",
+        "659d4ec2cbbf0962d3573b5b"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d357394a",
+        "659d4ec2cbbf0962d357394b",
+        "659d4ec2cbbf0962d357394c",
+        "659d4ec2cbbf0962d357394d",
+        "659d4ec2cbbf0962d357394e",
+        "659d4ec2cbbf0962d357394f",
+        "659d4ec2cbbf0962d3573950",
+        "659d4ec2cbbf0962d3573951",
+        "659d4ec2cbbf0962d3573952",
+        "659d4ec2cbbf0962d3573953",
+        "659d4ec2cbbf0962d3573954",
+        "659d4ec2cbbf0962d3573955",
+        "659d4ec2cbbf0962d3573956",
+        "659d4ec2cbbf0962d3573957",
+        "659d4ec2cbbf0962d3573958",
+        "659d4ec2cbbf0962d3573959",
+        "659d4ec2cbbf0962d357395a",
+        "659d4ec2cbbf0962d357395b",
+        "659d4ec2cbbf0962d357395c",
+        "659d4ec2cbbf0962d357395d",
+        "659d4ec2cbbf0962d357395e",
+        "659d4ec2cbbf0962d357395f",
+        "659d4ec2cbbf0962d3573960",
+        "659d4ec2cbbf0962d3573961",
+        "659d4ec2cbbf0962d3573962",
+        "659d4ec2cbbf0962d3573963",
+        "659d4ec2cbbf0962d3573964",
+        "659d4ec2cbbf0962d3573965",
+        "659d4ec2cbbf0962d3573966"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d357393f",
+      "text_snippet": "The table below contains the requirements or a group of requirements in the field of passive safety, already adopted by the World Forum and included into UN Regulations. For any requirement or group o...",
+      "error_type": "under_extraction",
+      "extracted_labels": [
+        "8.6",
+        "8.9",
+        "8.14",
+        "8.37"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573970",
+        "659d4ec2cbbf0962d35739b6",
+        "659d4ec2cbbf0962d35739c0",
+        "659d4ec2cbbf0962d3573ab3"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573970",
+        "659d4ec2cbbf0962d3573979",
+        "659d4ec2cbbf0962d35739b6",
+        "659d4ec2cbbf0962d35739c0",
+        "659d4ec2cbbf0962d35739c9",
+        "659d4ec2cbbf0962d35739d5",
+        "659d4ec2cbbf0962d35739e4",
+        "659d4ec2cbbf0962d3573ab3"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573979",
+        "659d4ec2cbbf0962d35739c9",
+        "659d4ec2cbbf0962d35739d5",
+        "659d4ec2cbbf0962d35739e4"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573951",
+      "text_snippet": "8.1.2.1.1.1. In a combination of which at least one component is used for the carriage of passengers, the performance of the service braking device and of the emergency braking device shall meet the r...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.1.2.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573952",
+      "text_snippet": "8.1.2.1.1.2. In other combinations.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.1.2.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573953",
+      "text_snippet": "8.1.2.1.1.2.1. The performance of the service braking device shall be such that the stopping distance is: UNRE3_6_4_0_proposed_p1_image-31 V = Initial speed in km/h S = Stopping distance in metres. (T...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.1.2.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573954",
+      "text_snippet": "8.1.2.1.1.2.2. The performance of the secondary braking device shall be such that the stopping distance is: UNRE3_6_4_0_proposed_p1_image-32 (The second term corresponding to a mean braking decelerati...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.1.2.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573950"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573955",
+      "text_snippet": "8.1.2.1.2. The performances indicated in paragraphs 8.1.2.1.1.1. and 8.1.2.1.1.2. above shall be checked by a type-0 test with the engine disconnected, as described in UN Regulation No. 13, Annex 4, p...",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.1.2.1.1",
+        "1.4",
+        "3",
+        "8.1.2.1.2",
+        "Annex 4"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573854",
+        "659d4ec2cbbf0962d35738b0",
+        "659d4ec2cbbf0962d3573950",
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573951",
+        "659d4ec2cbbf0962d3573952"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573854",
+        "659d4ec2cbbf0962d35738b0",
+        "659d4ec2cbbf0962d3573950",
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573951",
+        "659d4ec2cbbf0962d3573952"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573958",
+      "text_snippet": "8.1.2.2.1.1. In an emergency manoeuvre, the time elapsing between the moment when the control begins to be actuated and the moment when the braking force on the least favourably placed axle reaches th...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "4.1.1",
+        "8.1.2.2.1",
+        "Annex 4"
+      ],
+      "unresolved_labels": [
+        "4.1.1"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573957",
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573957",
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573959",
+      "text_snippet": "8.1.2.2.1.2. The action of the service brakes shall be appropriately distributed and synchronized between the motor vehicle and the trailer.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.1.2.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573957"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573957"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d357395d",
+      "text_snippet": "8.1.3.1.2. If the respective performances of the service and emergency braking devices are at least equal to 90 per cent of the performances prescribed in UN Regulation No. 13, Annex 4, paragraph 2.3....",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "2.3.2",
+        "8.1.3.1.2",
+        "Annex 4"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573879",
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573879",
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573983",
+      "text_snippet": "8.7.3.4.1. While moving the test device (see Figure 5) along the vehicle in accordance with paragraph 8.7.5.2. below, the components of the vehicle touched by the device shall be considered as either:",
+      "error_type": "under_extraction",
+      "extracted_labels": [
+        "8.7.5.2",
+        "8.7.3.4.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573992"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573992",
+        "659d4ec2cbbf0962d35739a6"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d35739a6"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573984",
+      "text_snippet": "8.7.3.4.1.1. Group 1: those parts of components of the vehicle which brush against the test device, or",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.7.3.4.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573983"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573983"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573985",
+      "text_snippet": "8.7.3.4.1.2. Group 2: those parts or components of the vehicle which strike against the test device.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.7.3.4.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573983"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573983"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573986",
+      "text_snippet": "8.7.3.4.1.3. In order to unambiguously differentiate between Group 1 and Group 2 parts or components, the following method shall be applied (Figure 1) Figure 1 UNRE3_6_4_0_proposed_p1_image-33 α > 45°...",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.7.3.4.1",
+        "Figure 1"
+      ],
+      "unresolved_labels": [
+        "Figure 1"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573983"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b49"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573983"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b49"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573992",
+      "text_snippet": "8.7.5.2. Test procedure The test device shall be moved from the front to the rear of the test vehicle, causing (if applicable and if they can be touched by the test device) the handlebars to turn to t...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "8.7.5.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d35739a7"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d35739a7"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573997",
+      "text_snippet": "8.7.6.2.1.1. In the case of a plate (Figure 2) Figure 2 UNRE3_6_4_0_proposed_p1_image-34 The corners shall have a radius of curvature (R) of the at least 3 mm. The edges shall have a radius of curvatu...",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.7.6.2.1",
+        "Figure 2"
+      ],
+      "unresolved_labels": [
+        "Figure 2"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573996"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b4a"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573996"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b4a"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573999",
+      "text_snippet": "8.7.6.2.1.2. In the case of a shaft (Figure 3) Figure 3 UNRE3_6_4_0_proposed_p1_image-35 The diameter of the shaft (d) shall be at least 10 mm. The edges at the end of the shaft shall have a radius of...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.7.6.2.1",
+        "Figure 3"
+      ],
+      "unresolved_labels": [
+        "Figure 3"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573996"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573996"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d357399c",
+      "text_snippet": "8.7.6.2.2.1. In the case of a plate (Figure 2) The corners shall have a radius of curvature (R) of at least 2 mm. The edges shall have a radius of curvature (r) of at least 2 mm.",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.7.6.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357399b"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b4a"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d357399b"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b4a"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d357399d",
+      "text_snippet": "8.7.6.2.2.2. In the case of a shaft (Figure 4) Figure 4 UNRE3_6_4_0_proposed_p1_image-37 The length (t) shall be less than d/2, if the diameter of the shaft (d) is less than 20 mm. The radius of curva...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.7.6.2.2",
+        "Figure 4"
+      ],
+      "unresolved_labels": [
+        "Figure 4"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357399b"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d357399b"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739ae",
+      "text_snippet": "8.8.2.1.1. For vehicles of categories M and N, the method described in UN Regulation No. 51, Annex 3, paragraph 3.2. (Measurement of noise emitted by stationary vehicles, in proximity to the exhaust).",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "3.2",
+        "8.8.2.1.1",
+        "Annex 3"
+      ],
+      "unresolved_labels": [
+        "3.2"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739af",
+      "text_snippet": "8.8.2.1.2. For vehicles of categories L2, L4, L5, the method described in UN Regulation No. 9, Annex 3, paragraph 3.2. (Measurement of noise emitted by stationary vehicles, in proximity to the exhaust...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "3.2",
+        "8.8.2.1.2",
+        "Annex 3"
+      ],
+      "unresolved_labels": [
+        "3.2"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739b0",
+      "text_snippet": "8.8.2.1.3. For vehicles of category L3, the method described in UN Regulation No. 41, Annex 3, paragraph 2. (Measurement of noise emitted by stationary motor cycles, in proximity to the exhaust).",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "2",
+        "8.8.2.1.3",
+        "Annex 3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357385b",
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d357385b",
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739b1",
+      "text_snippet": "8.8.2.1.4. For vehicles of category L1, the method described in UN Regulation No. 63, Annex 3, paragraph 3.2. (Measurement of noise emitted by stationary mopeds, in proximity to the exhaust).",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "3.2",
+        "8.8.2.1.4",
+        "Annex 3"
+      ],
+      "unresolved_labels": [
+        "3.2"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b65"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739fc",
+      "text_snippet": "8.24.4.1.3.1. Intake silencer (air filter or cleaner);",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739fd",
+      "text_snippet": "8.24.4.1.3.2. Carburettor or equivalent instrument;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739fe",
+      "text_snippet": "8.24.4.1.3.3. Inlet manifold (if cast separately from the carburettor or cylinder);",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d35739ff",
+      "text_snippet": "8.24.4.1.3.4. Cylinder;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a00",
+      "text_snippet": "8.24.4.1.3.5. Cylinder head;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a01",
+      "text_snippet": "8.24.4.1.3.6. Crankcase;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a02",
+      "text_snippet": "8.24.4.1.3.7. Exhaust pipe(s);",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a03",
+      "text_snippet": "8.24.4.1.3.8. Silencer(s);",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a04",
+      "text_snippet": "8.24.4.1.3.9. Transmission driver member (front chain wheel (sprocket) or pulley);",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a05",
+      "text_snippet": "8.24.4.1.3.10. Transmission driven member (rear chain wheel (sprocket) or pulley);",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a06",
+      "text_snippet": "8.24.4.1.3.11. Speed-limitation devices.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.1.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d35739fb"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a09",
+      "text_snippet": "8.24.4.2.1.1. His name or trade mark;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a08"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a08"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a0a",
+      "text_snippet": "8.24.4.2.1.2. The type of vehicle;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.4.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a08"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a08"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a0b",
+      "text_snippet": "8.24.4.2.1.3. The code number(s) or symbol(s) identifying the part or component marked in accordance with paragraph 8.24.4.1. above. A suggested model for simple correlation of the parts or components...",
+      "error_type": "over_extraction",
+      "extracted_labels": [
+        "8.24.4.1",
+        "8.24.4.2.1",
+        "Figure 7"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d35739f8",
+        "659d4ec2cbbf0962d3573a08",
+        "659d4ec2cbbf0962d3573a0c"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d35739f8",
+        "659d4ec2cbbf0962d3573a0c"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a08"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a17",
+      "text_snippet": "8.24.5.1.6.1. This provision applies equally to reed or rotary valve systems, if such removal or modification causes an increase in the design maximum speed of the vehicle of more than 5 km/h or 10 pe...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.5.1.6"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a16"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a16"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a18",
+      "text_snippet": "8.24.5.1.6.2. The valve guides of a four-stroke engine are not considered to be artificial restrictions.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.24.5.1.6"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a16"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a16"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a50",
+      "text_snippet": "8.30.3.6. \"Slope\" means the inclination, measured as a percentage (see Figure 9 below), of the supporting surface produced by raising or lowering one side of the supporting surface in relation to the...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "8.30.3.6",
+        "Figure 9"
+      ],
+      "unresolved_labels": [
+        "Figure 9"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a8d"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a8d"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a61",
+      "text_snippet": "8.30.5.1.1.1. The ability to support the vehicle, in such a manner as to ensure the lateral stability of the vehicle, whether on a horizontal supporting surface or under conditions of tilt, so that th...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a62",
+      "text_snippet": "8.30.5.1.1.2. The ability to support the vehicle in such a manner as to ensure positive positioning when the vehicle is under conditions of slope;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a63",
+      "text_snippet": "8.30.5.1.1.3. The ability to fold back into the closed or riding position automatically;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a64",
+      "text_snippet": "8.30.5.1.1.3.1. When the vehicle is returned to the normal (vertical) position for riding, or",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a65",
+      "text_snippet": "8.30.5.1.1.3.2. As a result of the vehicle being moved forward by a deliberate action of the rider, or",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a66",
+      "text_snippet": "8.30.5.1.1.3.3. Without disturbing the equilibrium of the vehicle, if the side stand comes into contact with the supporting surface while the vehicle is moving;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a67",
+      "text_snippet": "8.30.5.1.1.4. Notwithstanding the provisions of paragraph 8.30.5.1.1.3. above, the side stand shall nevertheless be designed and constructed in such a manner that",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a63"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a63"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a68",
+      "text_snippet": "8.30.5.1.1.4.1. Once moved into the open or parking position,",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a69",
+      "text_snippet": "8.30.5.1.1.4.2. With the vehicle inclined in order to bring the outer extremity of the side stand into contact with the ground, or",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a6a",
+      "text_snippet": "8.30.5.1.1.4.3. When the vehicle is left unattended in the parked position, the side stand will not automatically close if the angle of inclination is inadvertently changed (for example, because the v...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a6b",
+      "text_snippet": "8.30.5.1.2. Instead of conforming to the provisions of paragraphs 8.30.5.1.1.3. and 8.30.5.1.1.4. above, the vehicle may be equipped with a side stand which is connected to its ignition system in such...",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.30.5.1.1",
+        "8.30.5.1.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a63",
+        "659d4ec2cbbf0962d3573a67"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a63",
+        "659d4ec2cbbf0962d3573a67"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a6e",
+      "text_snippet": "8.30.5.2.1.1. The ability to support the vehicle with one wheel, both wheels or neither wheel in contact with the supporting surface in such a manner as to ensure the stability of the vehicle: (a) On...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a6f",
+      "text_snippet": "8.30.5.2.1.2. The ability to fold back into the closed or riding position automatically: (a) When the vehicle is moved forward in such a manner as to disengage the centre stand from the supporting sur...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.5.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a70",
+      "text_snippet": "8.30.5.2.2. Instead of conforming to the provisions of paragraph 8.30.5.2.1.2. above, a vehicle to which only a centre stand is fitted may be equipped with a centre stand which is connected to its ign...",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.30.5.2.1",
+        "8.30.5.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a6f"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a6f"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a7d",
+      "text_snippet": "8.30.6.3.1. A parking platform shall be used for the tests set out in paragraph 8.30.7.2. below.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.30.7.2",
+        "8.30.6.3.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a86"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a86"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a82",
+      "text_snippet": "8.30.7.1. Stability on a horizontal supporting surface (Test for paragraph 8.30.5.1.1.4. above).",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.30.5.1.1",
+        "8.30.7.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a67"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a67"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a86",
+      "text_snippet": "8.30.7.2. Stability on an inclined surface (Tests for paragraphs 8.30.5.1.1.1., 8.30.5.1.1.2., 8.30.5.2.1.1.2. and 8.30.5.2.1.1.3. above).",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.30.5.1.1",
+        "8.30.7.2",
+        "8.30.5.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a60",
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a61",
+        "659d4ec2cbbf0962d3573a62"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573a60",
+        "659d4ec2cbbf0962d3573a6d"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a61",
+        "659d4ec2cbbf0962d3573a62"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a88",
+      "text_snippet": "8.30.7.2.2. The parking platform shall be inclined as shown in Figures 8, 9(a) and 9(b) according to the following minimum tilt and slope inclinations: Side stand Centre stand Mopeds (%) Motor cycles...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "8.30.7.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a8c",
+        "659d4ec2cbbf0962d3573a8d",
+        "659d4ec2cbbf0962d3573a8e"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a8c",
+        "659d4ec2cbbf0962d3573a8d",
+        "659d4ec2cbbf0962d3573a8e"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573a9f",
+      "text_snippet": "8.33.2.1.2. In other cases (paragraphs 8.33.1.1.2. to 8.33.1.1.4. by reference to its own records or by request addressed to the administrative service of the country whose identifying number appears...",
+      "error_type": "under_extraction",
+      "extracted_labels": [
+        "8.33.1.1.2",
+        "8.33.2.1.2",
+        "8.33.1.1.4"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573a98",
+        "659d4ec2cbbf0962d3573a9a"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573a98",
+        "659d4ec2cbbf0962d3573a99",
+        "659d4ec2cbbf0962d3573a9a"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573a99"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ad1",
+      "text_snippet": "8.38.3.2.1.1. During the test, all operating conditions of the engine shall correspond to the specifications given by the manufacturer, for example, fuel, lubricating oil, timing of ignition or fuel i...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.3.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ad0"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ad0"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ad2",
+      "text_snippet": "8.38.3.2.1.2. The tyres used shall be of a type specified by the vehicle manufacturer. If the use of off-road tyres is optional, tyres for road use shall be fitted. The tyres shall be nearly new, but...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.3.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ad0"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ad0"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ad3",
+      "text_snippet": "8.38.3.2.1.3. If the engine coolant radiators are equipped with devices such as flaps, the measurements shall be carried out with them open. Standard test conditions are with fan operating normally; i...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.3.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ad0"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ad0"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ad5",
+      "text_snippet": "8.38.3.2.2.1. The vehicle shall be unladen. In the cabs of trucks and similar vehicles, not more than two persons (the driver and observer) shall be allowed, and in public service vehicles with more t...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.3.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ad4"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ad4"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ae1",
+      "text_snippet": "8.38.4.2.2.1. Vehicle with a manually-operated gear box",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.4.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ae2",
+      "text_snippet": "8.38.4.2.2.1.1. If the vehicle is fitted with a manually-operated gear box, it shall be in the highest gear with which the test is possible without exceeding 120 km/h; the gear setting shall not be ch...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.4.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ae3",
+      "text_snippet": "8.38.4.2.2.1.2. If, at an engine speed of 90 per cent of maximum power speed, a road speed of 120 km/h is exceeded in top gear, a lower gear shall be selected, but not lower than third for a four-spee...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.4.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ae4",
+      "text_snippet": "8.38.4.2.2.1.3. The initial engine speed shall be the lowest allowing a continuously increasing engine speed during the test, but not lower than 45 per cent of the maximum power speed, unless 120 km/h...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.4.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ae0"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573ae6",
+      "text_snippet": "8.38.4.2.3.1. For vehicles with automatic transmission, the initial engine speed shall be stabilized as near as possible to 45 per cent of the maximum power speed. The corresponding road speed shall b...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.4.2.3"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573ae5"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573ae5"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573af3",
+      "text_snippet": "8.38.5.2.1.1. The vertical co-ordinate of the microphone shall be 0.7 ± 0.05 m above the intersection of the unoccupied seat surface and the surface of the back of the seat.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.5.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573af4",
+      "text_snippet": "8.38.5.2.1.2. The horizontal co-ordinate shall be:",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.5.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573af5",
+      "text_snippet": "8.38.5.2.1.2.1. For an unoccupied seat (position A), the median plane (plane of symmetry) of the seat;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.5.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573af6",
+      "text_snippet": "8.38.5.2.1.2.2. For the driver's seat, with the driver present (position B), 0.2 ± 0.02 m to the right (to the left for right-hand drive vehicles) of the median plane of the seat.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.5.2.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573af8",
+      "text_snippet": "8.38.5.2.2.1. For the determination of the H point, the reference line on the manikin described in UN Regulation No. 46, Annex 8, is the line shown in Figure 11 below. The reference line is a straight...",
+      "error_type": "over_extraction",
+      "extracted_labels": [
+        "8.38.5.2.2",
+        "Annex 8",
+        "Figure 11"
+      ],
+      "unresolved_labels": [
+        "Annex 8"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af7",
+        "659d4ec2cbbf0962d3573b07"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b07"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573af9",
+      "text_snippet": "8.38.5.2.2.2. The microphone shall be placed 0.7 ± 0.05 m above the H point of the unoccupied seat, as measured on the reference line (see Figure 11 below).",
+      "error_type": "over_extraction",
+      "extracted_labels": [
+        "8.38.5.2.2",
+        "Figure 11"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af7",
+        "659d4ec2cbbf0962d3573b07"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b07"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573afa",
+      "text_snippet": "8.38.5.2.2.3. The horizontal co-ordinate of the microphone shall be the median plane (plane of symmetry) of the unoccupied seat. At the driver's seat the horizontal co-ordinate shall be 0.2 ± 0.02 m t...",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.5.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573afb",
+      "text_snippet": "8.38.5.2.2.4. If the vehicle seats are equipped with head-restraints, the distance of the microphone from the head-restraint centre shall be 0.1 ± 0.02 m.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "8.38.5.2.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b06",
+      "text_snippet": "Figure 10 Microphone position with respect to a seat (See paragraphs 8.38.5.2.1.2.1. and 8.38.5.2.1.2.2.) UNRE3_6_4_0_proposed_p1_image-51",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.38.5.2.1",
+        "Figure 10"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573af5",
+        "659d4ec2cbbf0962d3573af6"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af2"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573af5",
+        "659d4ec2cbbf0962d3573af6"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b07",
+      "text_snippet": "Figure 11 Microphone position with respect to a seat (See paragraphs 8.38.5.2.2.1. and 8.38.5.2.2.2.) UNRE3_6_4_0_proposed_p1_image-52",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "8.38.5.2.2",
+        "Figure 11"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573af8",
+        "659d4ec2cbbf0962d3573af9"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573af7"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573af8",
+        "659d4ec2cbbf0962d3573af9"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b10",
+      "text_snippet": "2.1.1. The \"H\" point and the \"R\" point and their relationship;",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "2.1.1"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357385e"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d357385e"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b11",
+      "text_snippet": "2.1.2. The actual torso angle and the design torso angle and their relationship.",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "2.1.2"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357385f"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d357385f"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b12",
+      "text_snippet": "2.2. \"Three-dimensional H-point machine\" (3-D \"H\" point machine) means the device used for the determination of \"H\" points and actual torso angles. This device is described in Appendix 1 to this annex...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "Appendix 1"
+      ],
+      "unresolved_labels": [
+        "Appendix 1"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b43"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b43"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b13",
+      "text_snippet": "2.3. \"H\" point means the pivot centre of the torso and thigh of the 3-D H machine installed in the vehicle seat in accordance with the procedure described in paragraph 4. below. The \"H\" point is locat...",
+      "error_type": "under_extraction",
+      "extracted_labels": [
+        "4",
+        "3.2.2"
+      ],
+      "unresolved_labels": [
+        "3.2.2"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357393b"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d357393b",
+        "659d4ec2cbbf0962d3573b23"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b23"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b16",
+      "text_snippet": "2.6. \"Actual torso angle\" means the angle measured between a vertical line through the \"H\" point and the torso line using the back angle quadrant on the 3-D H machine. The actual torso angle correspon...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "3.2.2"
+      ],
+      "unresolved_labels": [
+        "3.2.2"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b23"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b23"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b19",
+      "text_snippet": "2.9. \"Three-dimensional reference system\" means a system as described in Appendix 2 to this annex;",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "Appendix 2"
+      ],
+      "unresolved_labels": [
+        "Appendix 2"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b4b"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b4b"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b1d",
+      "text_snippet": "3.1. Data presentation For each seating position where reference data are required in order to demonstrate compliance with the provisions of the corresponding UN Regulation, all or an appropriate sele...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "Appendix 3"
+      ],
+      "unresolved_labels": [
+        "Appendix 3"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b51"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b51"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b20",
+      "text_snippet": "3.1.3. All indications necessary to adjust the seat (if it is adjustable) to the measuring position set out in paragraph 4.3. below.",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "4.3",
+        "3.1.3"
+      ],
+      "unresolved_labels": [
+        "4.3",
+        "3.1.3"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b2a"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b2a"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b22",
+      "text_snippet": "3.2.1. The coordinates of the \"H\" point and the value of the actual torso angle obtained by the procedure set out in paragraph 4. below shall be compared, respectively, with the coordinates of the \"R\"...",
+      "error_type": "mixed",
+      "extracted_labels": [
+        "4",
+        "3.2.1"
+      ],
+      "unresolved_labels": [
+        "3.2.1"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d357393b"
+      ],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b27"
+      ],
+      "false_positives": [
+        "659d4ec2cbbf0962d357393b"
+      ],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b27"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b25",
+      "text_snippet": "3.2.4. If the \"H\" point or the actual torso angle does not satisfy the requirements of paragraph 3.2.2. above, the \"H\" point and the actual torso angle shall be determined twice more (three times in a...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "3.2.2",
+        "3.2.3",
+        "3.2.4"
+      ],
+      "unresolved_labels": [
+        "3.2.2",
+        "3.2.3",
+        "3.2.4"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b23",
+        "659d4ec2cbbf0962d3573b24"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b23",
+        "659d4ec2cbbf0962d3573b24"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b26",
+      "text_snippet": "3.2.5. If the results of at least two of the three operations described in paragraph 3.2.4. above do not satisfy the requirements of paragraph 3.2.2. above, or if the verification cannot take place be...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "3.2.4",
+        "3.2.2",
+        "3.2.5"
+      ],
+      "unresolved_labels": [
+        "3.2.4",
+        "3.2.2",
+        "3.2.5"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b23",
+        "659d4ec2cbbf0962d3573b25"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b23",
+        "659d4ec2cbbf0962d3573b25"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b29",
+      "text_snippet": "4.2. The vehicle shall be in the measuring attitude defined in paragraph 2.11. above.",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "2.11"
+      ],
+      "unresolved_labels": [
+        "2.11"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b1b"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b1b"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b33",
+      "text_snippet": "4.7.3. Other designated seating positions: The general procedure indicated in paragraph 4.7.1. above shall be followed, except that the feet shall be placed as specified by the vehicle manufacturer.",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "4.7.1",
+        "4.7.3"
+      ],
+      "unresolved_labels": [
+        "4.7.1",
+        "4.7.3"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b2f"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b2f"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b3b",
+      "text_snippet": "4.13. Holding the T-bar to prevent the 3-D H machine from sliding forward on the seat cushion, proceed as follows: (a) Return the back pan to the seat-back, (b) Alternately apply and release a horizon...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "4.12"
+      ],
+      "unresolved_labels": [
+        "4.12"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b3a"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b3a"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b43",
+      "text_snippet": "Annex 1 - Appendix 1 Description of the three-dimensional \"H\" point machine (3-D H machine)1",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 1",
+        "Appendix 1"
+      ],
+      "unresolved_labels": [
+        "Appendix 1"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b09"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b09"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b4b",
+      "text_snippet": "Annex 1 - Appendix 2 Three-dimensional reference system",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 1",
+        "Appendix 2"
+      ],
+      "unresolved_labels": [
+        "Appendix 2"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b09"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b09"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b51",
+      "text_snippet": "Annex 1 - Appendix 3 Reference data concerning seating positions",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 1",
+        "Appendix 3"
+      ],
+      "unresolved_labels": [
+        "Appendix 3"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b09"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b09"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "65c641b1ab26fb4924dbf36c",
+      "text_snippet": "Note: List reference data for further seating positions under paragraphs 3.2., 3.3., etc.",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "3.2"
+      ],
+      "unresolved_labels": [
+        "3.2"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b21"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b21"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b72",
+      "text_snippet": "6. Appendices content Appendix 1 shows the historical development of on-road and non-road emission standards and fuel quality (based on CEN standards). Appendix 2 details the fuel parameters aligned w...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "Appendix 1",
+        "Appendix 2",
+        "Appendix 3",
+        "Appendix 4"
+      ],
+      "unresolved_labels": [
+        "Appendix 1",
+        "Appendix 2",
+        "Appendix 3",
+        "Appendix 4"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b7d",
+        "659d4ec2cbbf0962d3573b82",
+        "659d4ec2cbbf0962d3573b85",
+        "659d4ec2cbbf0962d3573b89"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b7d",
+        "659d4ec2cbbf0962d3573b82",
+        "659d4ec2cbbf0962d3573b85",
+        "659d4ec2cbbf0962d3573b89"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b7d",
+      "text_snippet": "Annex 4 - Appendix 1 Evolution of the UNECE emission limits",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 4",
+        "Appendix 1"
+      ],
+      "unresolved_labels": [
+        "Appendix 1"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b82",
+      "text_snippet": "Annex 4 - Appendix 2 Evolution of stringency of market fuel quality standards",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 4",
+        "Appendix 2"
+      ],
+      "unresolved_labels": [
+        "Appendix 2"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b85",
+      "text_snippet": "Annex 4 - Appendix 3 Correlation between UN Regulations and Euro standards*",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 4",
+        "Appendix 3"
+      ],
+      "unresolved_labels": [
+        "Appendix 3"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573b89",
+      "text_snippet": "Annex 4 - Appendix 4 Housekeeping",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 4",
+        "Appendix 4"
+      ],
+      "unresolved_labels": [
+        "Appendix 4"
+      ],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b67"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573baa",
+      "text_snippet": "Annex 5 – Appendix Human-Machine Interaction (HMI) - Considerations for control systems of ADAS",
+      "error_type": "spurious_extraction",
+      "extracted_labels": [
+        "Annex 5"
+      ],
+      "unresolved_labels": [],
+      "predicted_ids": [
+        "659d4ec2cbbf0962d3573b8b"
+      ],
+      "ground_truth_ids": [],
+      "false_positives": [
+        "659d4ec2cbbf0962d3573b8b"
+      ],
+      "false_negatives": []
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573bac",
+      "text_snippet": "1. Introduction Automated control systems are becoming more common in new road vehicles. In general, automation is designed to assist with mechanical or electrical accomplishment of tasks (Wickens & H...",
+      "error_type": "complete_miss",
+      "extracted_labels": [
+        "Figure 1",
+        "Figure 2"
+      ],
+      "unresolved_labels": [
+        "Figure 1",
+        "Figure 2"
+      ],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573b49",
+        "659d4ec2cbbf0962d3573bb1"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573b49",
+        "659d4ec2cbbf0962d3573bb1"
+      ]
+    },
+    {
+      "paragraph_id": "659d4ec2cbbf0962d3573bb7",
+      "text_snippet": "3. Driver-in-the-loop The notion of driver-in-the-loop means that a driver is involved in the driving task and is aware of the vehicle status and road traffic situation. Being in-the-loop means that t...",
+      "error_type": "complete_miss",
+      "extracted_labels": [],
+      "unresolved_labels": [],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "659d4ec2cbbf0962d3573947",
+        "659d4ec2cbbf0962d3573b49",
+        "659d4ec2cbbf0962d3573b4a"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "659d4ec2cbbf0962d3573947",
+        "659d4ec2cbbf0962d3573b49",
+        "659d4ec2cbbf0962d3573b4a"
+      ]
+    },
+    {
+      "paragraph_id": "65a78d1751cc3e398aba21c4",
+      "text_snippet": "4.1. General: (a) Everyone’s right to his or her privacy and communications has to be respected. (b) Personal data must be processed lawfully, fairly and in a transparent manner in relation to the dat...",
+      "error_type": "complete_miss",
+      "extracted_labels": [],
+      "unresolved_labels": [],
+      "predicted_ids": [],
+      "ground_truth_ids": [
+        "65a78d1751cc3e398aba21c1",
+        "65a78d1751cc3e398aba21c2"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "65a78d1751cc3e398aba21c1",
+        "65a78d1751cc3e398aba21c2"
+      ]
+    }
+  ]
+}
